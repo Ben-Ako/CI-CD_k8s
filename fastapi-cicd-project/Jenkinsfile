@@ -5,7 +5,7 @@ pipeline {
 
     environment {
         APP_NAME      = "fastapi-cicd-demo"
-        DOCKER_USER   = "sunnyaws1984"
+        DOCKER_USER   = "chucliff"
         IMAGE_NAME    = "${DOCKER_USER}/${APP_NAME}"
         K8S_NAMESPACE = "default"
     }
